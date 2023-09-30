@@ -1,0 +1,2 @@
+- Lecture recordings links added to calender events what have passed
+- Enable enrolment on societies, so society events can be loaded onto personal calenders
